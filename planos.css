@@ -1,0 +1,81 @@
+ .plano{
+    background-color: #cbd1cb;
+    width: 270px;
+   
+  
+  border: solid 2px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+h2{
+    color: #52432f;
+}
+p{
+    color: #83725c;
+}
+h1{
+   text-align: center;
+   font-size: 65px;
+}
+body{
+    background-color: #fffff4;
+    
+}
+ #planos{
+ text-align: center;
+  margin: 0 auto;
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+   
+  }
+
+fieldset {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+    width: 400px;
+     margin: 0 auto;
+    
+  }
+  label {
+   padding-left: 60px;
+   display: flex;
+   color: #52432f;
+   font-size: large;
+  }
+    input {
+    width: 70%;
+    padding: 8px;
+    margin-bottom: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    height: 20px;
+  }
+
+  .btn-submit{
+    width: 80%;
+    padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0.5rem;
+            background-color: #5e6e4c;
+            color: aliceblue;
+  }
+  #instrutor{
+    width: 75%;
+    height: 38px;
+      padding: 8px;
+    margin-bottom: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color:#83725c;
+
+  }

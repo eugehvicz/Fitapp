@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fit App</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <h1>Fit App</h1>
+    <form action="" id="form-group">
+        <fieldset>
+      <label for="Nome">Nome </label>
+      <input
+        type="text"
+        id="nome"
+        name="nome"
+        required
+        placeholder="Ex:Geovanna"
+      />
+      <label for="Especialidade"> Especialidade</label>
+      <input
+        type="text"
+        id="Especialidade"
+        name="Especialidade"
+        required
+        placeholder="Ex:Hipertrofia"
+      />
+      <label for="turnos">Turno</label>
+      
+      <select name="turnos" id="Turno">
+        <option value="Manhã">Manhã</option>
+        <option value="Tarde">Tarde</option>
+        <option value="Noite">Noite</option>
+      </select>
+      <label for="Salario"> Salário</label>
+      <input type="number" id="numero">
+      <label for="Anotacao">Anotação</label>
+      <input type="text" id="anotar" name="anotar" placeholder="Ex: Chegar atrasado">
+       <button type="submit" class="btn-submit">Enviar</button>
+    </fieldset>
+   
+    </form>
+
+    <div id="persos"></div>
+    
+
+    <script src="script.js"></script>
+  </body>
+</html>

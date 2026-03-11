@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./planos.css" />
+  </head>
+  <body>
+    <h1>FIT APP</h1>
+    <form action="" id="form-plan">
+      <fieldset>
+        <label for="NomePlan">Nome do Plano:</label>
+        <input
+          type="text"
+          id="NomePlan"
+          required
+          placeholder="Ex: Hipertrofia 1"
+        />
+        <label for="Objetivo">Objetivo:</label>
+        <input
+          type="text"
+          id="Objetivo"
+          required
+          placeholder="Ex: quadricpes"
+        />
+        <label for="Dura">Duração: </label>
+        <input type="number" id="Dura" required placeholder="Ex: 3 meses" />
+        <select name="instrutor" id="instrutor"></select>
+        <button type="submit" class="btn-submit">Enviar</button>
+      </fieldset>
+    </form>
+    <div id="planos"></div>
+
+    <script src="script2.js"></script>
+  </body>
+</html>
